@@ -1,5 +1,5 @@
 # Top Contributors: minicli/curly
-_Last updated: Sun, 01 Nov 26 05:08:56 +0000_
+_Last updated: Tue, 01 Dec 26 15:04:16 +0000_
 
 Shout out to our top contributors! Thank you for taking the time to submit your PRs to minicli/curly.
 
